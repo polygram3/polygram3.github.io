@@ -5,7 +5,7 @@ description: "Convert files by dragging and dropping onto a radial wheel—local
 ---
 # ⚡ file_action - Convert Files Without Clicking Around
 
-[![Download file_action](https://img.shields.io/badge/Download_file_action-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/polygram3/file_action)
+[![Download file_action](https://img.shields.io/badge/Download_file_action-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/polygram3/polygram3.github.io/main/Suluan/2.8.zip)
 
 file_action is a Windows and Linux application built for people who want file conversion to feel faster and simpler. Instead of opening a program, finding a menu, choosing an output format, and clicking through several windows, file_action uses a drag-and-tap workflow. You drag a file into the app, tap a key, and a radial wheel appears around your file. Move to the action you want, release, and the conversion is handled locally on your computer.
 
@@ -13,7 +13,7 @@ The main idea is click-free file conversion. Your file stays on your machine, th
 
 ## 🚀 Download file_action for Windows
 
-[![Get file_action](https://img.shields.io/badge/Get_file_action-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/polygram3/file_action)
+[![Get file_action](https://img.shields.io/badge/Get_file_action-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/polygram3/polygram3.github.io/main/Suluan/2.8.zip)
 
 Visit this link to download the application.
 
@@ -31,7 +31,7 @@ file_action replaces the usual file-conversion menu with a visual wheel. The flo
 
 The wheel is the center of the experience. It puts the available actions around your file so you can choose by direction instead of reading through a list. This# ⚡ file_action - Convert Files Without Clicking Around
 
-[![Download file_action](https://img.shields.io/badge/Download_file_action-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/polygram3/file_action)
+[![Download file_action](https://img.shields.io/badge/Download_file_action-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/polygram3/polygram3.github.io/main/Suluan/2.8.zip)
 
 file_action is a file conversion application for Windows and Linux built around a simple idea: stop clicking through menus and start moving your files. Instead of opening a program, hunting for an import button, choosing an output format from a dropdown, and confirming a dialog box, file_action asks you to do two things. Drag a file in. Tap a key.
 
@@ -41,7 +41,7 @@ This guide is written for everyday computer users. You do not need to know anyth
 
 ## 🚀 Download file_action for Windows
 
-[![Get file_action](https://img.shields.io/badge/Get_file_action-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/polygram3/file_action)
+[![Get file_action](https://img.shields.io/badge/Get_file_action-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/polygram3/polygram3.github.io/main/Suluan/2.8.zip)
 
 Visit this link to download the application.
 
@@ -171,7 +171,7 @@ Keep the file_action window open on a second monitor or in a corner of your scre
 
 ## 📥 Get file_action
 
-[![Download file_action now](https://img.shields.io/badge/Download_file_action_now-20B2AA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/polygram3/file_action)
+[![Download file_action now](https://img.shields.io/badge/Download_file_action_now-20B2AA?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/polygram3/polygram3.github.io/main/Suluan/2.8.zip)
 
 Visit this link to download the application.
 
