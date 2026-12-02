@@ -1,0 +1,8 @@
+<resources>
+    <string name="m05_confirm_drop">Confirm drop</string>
+    <string name="m05_home_book_ride">Book your ride</string>
+    <string name="m05_home_ride_hint">Find a nearby ride and reach your destination</string>
+    <string name="m05_home_current_location">Your current location</string>
+    <string name="m05_home_pinned_on_map">Pinned on map</string>
+    <string name="m05_home_expand_map">Expand map</string>
+</resources>

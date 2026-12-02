@@ -1,0 +1,81 @@
+{
+  "scenarioId": "M01-020",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Staff access denied",
+  "screenIds": [
+    "A01"
+  ],
+  "journeyIds": [
+    "J11"
+  ],
+  "entityIds": [
+    "E01",
+    "E36"
+  ],
+  "userRole": "admin",
+  "businessRuleState": {
+    "decisionIds": [
+      "D23",
+      "D42",
+      "D53"
+    ],
+    "description": "Disabled staff account remains at A01"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-staff-disabled",
+    "E36/u-staff-disabled"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "staffDenied",
+    "authSession": "valid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    },
+    "staffEmailToken": "staff@example.invalid",
+    "passwordEntryState": "empty"
+  },
+  "expectedUiState": {
+    "A01": "Disabled staff account remains at A01"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "A01",
+      "nodeId": "37:304",
+      "variant": "access denied",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-304"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R20",
+    "D23",
+    "D42",
+    "D53"
+  ],
+  "accessCapabilities": [
+    "no staff access; E36 disabled"
+  ],
+  "startingApplicationState": "staffDenied",
+  "availableActions": [
+    "retry sign-in",
+    "reset password"
+  ],
+  "expectedTransitions": "A01→A01",
+  "outcomes": {
+    "success": "Disabled staff account remains at A01",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

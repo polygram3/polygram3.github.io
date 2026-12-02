@@ -1,0 +1,8 @@
+<resources>
+    <string name="m05_confirm_drop">ड्रॉप तय करें</string>
+    <string name="m05_home_book_ride">अपनी सवारी बुक करें</string>
+    <string name="m05_home_ride_hint">पास की सवारी खोजें और अपनी मंज़िल तक पहुँचें</string>
+    <string name="m05_home_current_location">आपकी वर्तमान जगह</string>
+    <string name="m05_home_pinned_on_map">मानचित्र पर चुनी गई जगह</string>
+    <string name="m05_home_expand_map">मानचित्र बड़ा करें</string>
+</resources>

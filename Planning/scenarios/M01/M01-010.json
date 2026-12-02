@@ -1,0 +1,88 @@
+{
+  "scenarioId": "M01-010",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Expired or invalidated session",
+  "screenIds": [
+    "S01",
+    "S02"
+  ],
+  "journeyIds": [
+    "J01",
+    "J12"
+  ],
+  "entityIds": [
+    "E01",
+    "E02",
+    "E32"
+  ],
+  "userRole": "passenger",
+  "businessRuleState": {
+    "decisionIds": [
+      "D03",
+      "D26"
+    ],
+    "description": "Sign-in required; no protected content"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-pass",
+    "E02/u-pass",
+    "E32/support"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "expiredSession",
+    "authSession": "invalid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S01": "Sign-in required; no protected content",
+    "S02": "Sign-in required; no protected content"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S02",
+      "nodeId": "37:40",
+      "variant": "phone entry",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-40"
+    },
+    {
+      "screenId": "S01",
+      "nodeId": "37:83",
+      "variant": "session expired",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-83"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R01",
+    "R23",
+    "D03",
+    "D26"
+  ],
+  "accessCapabilities": [
+    "public entry and authentication only"
+  ],
+  "startingApplicationState": "expiredSession",
+  "availableActions": [
+    "sign in again"
+  ],
+  "expectedTransitions": "S01→S02",
+  "outcomes": {
+    "success": "Sign-in required; no protected content",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

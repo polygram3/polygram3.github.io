@@ -1,0 +1,95 @@
+{
+  "scenarioId": "M01-001",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "First launch, English",
+  "screenIds": [
+    "S01",
+    "S02"
+  ],
+  "journeyIds": [
+    "J01"
+  ],
+  "entityIds": [
+    "E32"
+  ],
+  "userRole": "guest",
+  "businessRuleState": {
+    "decisionIds": [
+      "D01",
+      "D02",
+      "D03",
+      "D43"
+    ],
+    "description": "English entry and privacy link"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E32/support"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "firstLaunch",
+    "authSession": "none",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S01": "English entry and privacy link",
+    "S02": "English entry and privacy link"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S01",
+      "nodeId": "37:47",
+      "variant": "first launch",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-47"
+    },
+    {
+      "screenId": "S02",
+      "nodeId": "37:40",
+      "variant": "phone entry",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-40"
+    },
+    {
+      "screenId": "S02",
+      "nodeId": "39:435",
+      "variant": "English code sent",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=39-435"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R01",
+    "R22",
+    "D01",
+    "D02",
+    "D03",
+    "D43"
+  ],
+  "accessCapabilities": [
+    "public entry and authentication only"
+  ],
+  "startingApplicationState": "firstLaunch",
+  "availableActions": [
+    "continue",
+    "choose language",
+    "open privacy"
+  ],
+  "expectedTransitions": "S01→S02",
+  "outcomes": {
+    "success": "English entry and privacy link",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

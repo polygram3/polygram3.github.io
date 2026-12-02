@@ -1,0 +1,86 @@
+{
+  "scenarioId": "M01-016",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Lost driver eligibility",
+  "screenIds": [
+    "S05"
+  ],
+  "journeyIds": [
+    "J04",
+    "J05"
+  ],
+  "entityIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E28"
+  ],
+  "userRole": "passenger",
+  "businessRuleState": {
+    "decisionIds": [
+      "D03",
+      "D24",
+      "D44"
+    ],
+    "description": "Driver access unavailable; Passenger remains"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-blocked",
+    "E02/u-blocked",
+    "E03/u-blocked",
+    "E28/restriction-demo-01"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "driverSuspended",
+    "authSession": "valid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S05": "Driver access unavailable; Passenger remains"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S05",
+      "nodeId": "37:206",
+      "variant": "eligibility lost",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-206"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R01",
+    "R21",
+    "D03",
+    "D24",
+    "D44"
+  ],
+  "accessCapabilities": [
+    "passenger access",
+    "own account and application entry"
+  ],
+  "startingApplicationState": "driverSuspended",
+  "availableActions": [
+    "return Passenger",
+    "view status"
+  ],
+  "expectedTransitions": "P01→S05→P01/D05",
+  "outcomes": {
+    "success": "Driver access unavailable; Passenger remains",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

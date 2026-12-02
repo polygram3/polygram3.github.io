@@ -1,0 +1,33 @@
+{
+  "name": "safarsaathi-functions",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": "22"
+  },
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "emulators": "bash scripts/start-emulators.sh",
+    "emulators:android": "bash scripts/start-emulators.sh",
+    "emulators:phone": "bash scripts/start-emulators.sh --lan",
+    "test:emulator": "node scripts/smoke-m01.mjs",
+    "test:m02:emulator": "M02_AUTH_PORT=19099 M02_FUNCTIONS_PORT=15001 M02_FIRESTORE_PORT=18080 M02_STORAGE_PORT=19199 node scripts/smoke-m02.mjs",
+    "test:m03:emulator": "node scripts/smoke-m03.mjs",
+    "test:duty:emulator": "node scripts/smoke-duty.mjs",
+    "test:m05:emulator": "node scripts/smoke-m05.mjs",
+    "test:m06:emulator": "node scripts/smoke-m06.mjs",
+    "test:m07:emulator": "node scripts/smoke-m07.mjs",
+    "test:driver-push": "npm run build && node --test scripts/test-driver-push.mjs"
+  },
+  "dependencies": {
+    "agora-token": "^2.0.5",
+    "firebase-admin": "14.5.1",
+    "firebase-functions": "7.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.17",
+    "firebase-tools": "15.37.0",
+    "typescript": "6.0.3"
+  }
+}

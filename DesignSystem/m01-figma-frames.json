@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "fileKey": "9p6Spi1u86fe978dd1f0Lm",
+  "pageId": "27:5",
+  "frames": [
+    {
+      "nodeId": "85:487",
+      "name": "S02 · Phone sign-in · M01-001 · High fidelity review",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-001"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "92:563",
+      "name": "S01 · Launch · M01-001 · High fidelity",
+      "screenId": "S01",
+      "scenarioIds": [
+        "M01-001"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "92:595",
+      "name": "S03 · Name setup · M01-002 · High fidelity · हिन्दी",
+      "screenId": "S03",
+      "scenarioIds": [
+        "M01-002"
+      ],
+      "sectionId": "143:1821",
+      "referenceOnly": true
+    },
+    {
+      "nodeId": "92:650",
+      "name": "S02 · Code sent · M01-001 · High fidelity",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-001"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "92:698",
+      "name": "S03 · Name setup · M01-002 · High fidelity · English",
+      "screenId": "S03",
+      "scenarioIds": [
+        "M01-002"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "92:727",
+      "name": "S05 · Role access · M01-013 · High fidelity · approved",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-013"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "92:768",
+      "name": "S05 · Role access · M01-011 · High fidelity · pending",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-011"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:839",
+      "name": "S05 · Role access · M01-015 · High fidelity · ride underway",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-015"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:861",
+      "name": "S05 · Role access · M01-016,023 · High fidelity · restricted",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-016"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:883",
+      "name": "S05 · Role access · M01-014 · High fidelity · break required",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-014"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:905",
+      "name": "S05 · Role access · M01-012 · High fidelity · no profile",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-012"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:974",
+      "name": "S09 · Language settings · M01-021 · High fidelity · Driver EN",
+      "screenId": "S09",
+      "scenarioIds": [
+        "M01-021"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1024",
+      "name": "S09 · Language settings · M01-021 · High fidelity · Driver HI",
+      "screenId": "S09",
+      "scenarioIds": [
+        "M01-021"
+      ],
+      "sectionId": "143:1821",
+      "referenceOnly": true
+    },
+    {
+      "nodeId": "100:1063",
+      "name": "S09 · Save failed · M01-021 · High fidelity · Driver EN",
+      "screenId": "S09",
+      "scenarioIds": [
+        "M01-021"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1099",
+      "name": "S09 · Language settings · M01-021 · High fidelity · Passenger EN",
+      "screenId": "S09",
+      "scenarioIds": [
+        "M01-021"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1131",
+      "name": "S02 · Invalid code · M01-005 · High fidelity",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-005"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1170",
+      "name": "S04 · Location denied · M01-017 · High fidelity · Passenger",
+      "screenId": "S04",
+      "scenarioIds": [
+        "M01-017"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1210",
+      "name": "S04 · Driver GPS required · M01-018 · High fidelity",
+      "screenId": "S04",
+      "scenarioIds": [
+        "M01-018"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1231",
+      "name": "S07 · Protected link sign-in · M01-022 · High fidelity",
+      "screenId": "S07",
+      "scenarioIds": [
+        "M01-022"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1257",
+      "name": "A01 · Staff sign-in · M01-019 · High fidelity",
+      "screenId": "A01",
+      "scenarioIds": [
+        "M01-019"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1280",
+      "name": "A01 · Access denied · M01-020 · High fidelity",
+      "screenId": "A01",
+      "scenarioIds": [
+        "M01-020"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1307",
+      "name": "A01 · Session expired · M01-025 · High fidelity",
+      "screenId": "A01",
+      "scenarioIds": [
+        "M01-025"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1334",
+      "name": "S01 · First launch · M01-001 · High fidelity · Hindi",
+      "screenId": "S01",
+      "scenarioIds": [
+        "M01-001"
+      ],
+      "sectionId": "143:1821",
+      "referenceOnly": true
+    },
+    {
+      "nodeId": "100:1366",
+      "name": "S02 · Expired code · M01-006 · High fidelity",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-006"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1405",
+      "name": "S02 · Rate limited · M01-007 · High fidelity",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-007"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1444",
+      "name": "S02 · Offline verification · M01-008 · High fidelity",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-008"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1483",
+      "name": "S03 · Empty name · M01-002 · High fidelity",
+      "screenId": "S03",
+      "scenarioIds": [
+        "M01-002"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1508",
+      "name": "S05 · Break change failed · M01-014 · High fidelity",
+      "screenId": "S05",
+      "scenarioIds": [
+        "M01-014"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1535",
+      "name": "A01 · Password reset · M01-024 · High fidelity",
+      "screenId": "A01",
+      "scenarioIds": [
+        "M01-024"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1569",
+      "name": "S02 · Phone sign-in · M01-002 · High fidelity · Hindi",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-002"
+      ],
+      "sectionId": "143:1821",
+      "referenceOnly": true
+    },
+    {
+      "nodeId": "100:1612",
+      "name": "S02 · Code sent · M01-002 · High fidelity · Hindi",
+      "screenId": "S02",
+      "scenarioIds": [
+        "M01-002"
+      ],
+      "sectionId": "143:1821",
+      "referenceOnly": true
+    },
+    {
+      "nodeId": "100:1660",
+      "name": "S01 · Restoring passenger session · M01-003,009 · High fidelity",
+      "screenId": "S01",
+      "scenarioIds": [
+        "M01-003"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    },
+    {
+      "nodeId": "100:1682",
+      "name": "A01 · Reset request submitted · M01-024 · High fidelity",
+      "screenId": "A01",
+      "scenarioIds": [
+        "M01-024"
+      ],
+      "sectionId": "31:53",
+      "referenceOnly": false
+    }
+  ],
+  "primarySectionId": "31:53",
+  "legacyLocalizationSectionId": "143:1821"
+}

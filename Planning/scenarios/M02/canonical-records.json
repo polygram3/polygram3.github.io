@@ -1,0 +1,139 @@
+{
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "featureModuleId": "M02",
+  "baseDatasetRef": "../M01/canonical-records.json",
+  "serverNow": "2026-11-13T08:00:00Z",
+  "notes": [
+    "Synthetic design data only. Reuse u-pending/Nila Example, u-driver/Aman Example, u-staff, veh-demo-01 and their E01-E04/E06-E07 records from M01.",
+    "No Aadhaar number, real registration, phone, photo bytes or review credential is present. Evidence paths are inert examples."
+  ],
+  "records": {
+    "E05": {
+      "photo-nila-v1": {
+        "ownerUid": "u-pending",
+        "subjectType": "driver",
+        "subjectId": "u-pending",
+        "kind": "profilePhoto",
+        "storagePath": "synthetic/u-pending/photo-v1",
+        "reviewStatus": "pending",
+        "revision": 1,
+        "uploadedAt": "2026-11-13T07:20:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "licence-front-nila-v1": {
+        "ownerUid": "u-pending",
+        "subjectType": "driver",
+        "subjectId": "u-pending",
+        "kind": "licenceFront",
+        "storagePath": "synthetic/u-pending/licence-front-v1",
+        "reviewStatus": "pending",
+        "revision": 1,
+        "uploadedAt": "2026-11-13T07:21:00Z",
+        "expiresAt": "2027-12-13T00:00:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "licence-back-nila-v1": {
+        "ownerUid": "u-pending",
+        "subjectType": "driver",
+        "subjectId": "u-pending",
+        "kind": "licenceBack",
+        "storagePath": "synthetic/u-pending/licence-back-v1",
+        "reviewStatus": "pending",
+        "revision": 1,
+        "uploadedAt": "2026-11-13T07:22:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "aadhaar-nila-v1": {
+        "ownerUid": "u-pending",
+        "subjectType": "driver",
+        "subjectId": "u-pending",
+        "kind": "maskedAadhaar",
+        "storagePath": "synthetic/u-pending/masked-aadhaar-v1",
+        "reviewStatus": "pending",
+        "revision": 1,
+        "uploadedAt": "2026-11-13T07:23:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "rc-m02-v1": {
+        "ownerUid": "u-pending",
+        "subjectType": "vehicle",
+        "subjectId": "veh-m02-01",
+        "kind": "rc",
+        "storagePath": "synthetic/veh-m02-01/rc-v1",
+        "reviewStatus": "pending",
+        "revision": 1,
+        "uploadedAt": "2026-11-13T07:26:00Z",
+        "expiresAt": "2027-02-20T00:00:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "owner-auth-m02-v1": {
+        "ownerUid": "u-pending",
+        "subjectType": "vehicle",
+        "subjectId": "veh-m02-01",
+        "kind": "ownerAuthorization",
+        "storagePath": "synthetic/veh-m02-01/authorization-v1",
+        "reviewStatus": "pending",
+        "revision": 1,
+        "uploadedAt": "2026-11-13T07:27:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "licence-aman-approved": {
+        "ownerUid": "u-driver",
+        "subjectType": "driver",
+        "subjectId": "u-driver",
+        "kind": "licenceFront",
+        "storagePath": "synthetic/u-driver/licence-approved",
+        "reviewStatus": "approved",
+        "revision": 1,
+        "uploadedAt": "2026-10-01T08:00:00Z",
+        "expiresAt": "2026-12-13T00:00:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      },
+      "licence-aman-renewal": {
+        "ownerUid": "u-driver",
+        "subjectType": "driver",
+        "subjectId": "u-driver",
+        "kind": "licenceFront",
+        "storagePath": "synthetic/u-driver/licence-renewal",
+        "reviewStatus": "pending",
+        "revision": 2,
+        "uploadedAt": "2026-11-13T07:30:00Z",
+        "supersedesId": "licence-aman-approved",
+        "expiresAt": "2028-12-13T00:00:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E06": {
+      "veh-m02-01": {
+        "vehicleId": "veh-m02-01",
+        "registrationKey": "registration-demo-m02",
+        "registrationNumber": "DEMO-VEHICLE-M02",
+        "type": "eRickshaw",
+        "ownerName": "Example Owner",
+        "createdAt": "2026-11-13T07:25:00Z",
+        "rcExpiry": "2027-02-20T00:00:00Z",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E07": {
+      "u-pending_veh-m02-01": {
+        "driverId": "u-pending",
+        "vehicleId": "veh-m02-01",
+        "status": "pending",
+        "createdAt": "2026-11-13T07:27:00Z",
+        "ownerAuthorizationEvidenceId": "owner-auth-m02-v1",
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z"
+      }
+    }
+  }
+}

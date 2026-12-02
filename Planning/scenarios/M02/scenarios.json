@@ -1,0 +1,19 @@
+{
+  "featureModuleId": "M02",
+  "canonicalRecordsRef": "canonical-records.json",
+  "existingRecordsRef": "../M01/canonical-records.json",
+  "scenarios": [
+    {"id":"M02-001","screens":["D02","D03","D04"],"state":"new application and draft","recordRefs":["M01:E02:u-pass"],"rule":"One driver profile; passenger access remains."},
+    {"id":"M02-012","screens":["D05","A03"],"state":"submitted and pending","recordRefs":["M01:E04:u-pending","M02:E05:photo-nila-v1","M02:E05:licence-front-nila-v1","M02:E05:licence-back-nila-v1","M02:E05:aadhaar-nila-v1"]},
+    {"id":"M02-002","screens":["D03","D05","A03"],"state":"licence front correction","recordRefs":["M01:E04:u-pending","M02:E05:licence-front-nila-v1"],"override":"Licence front needsCorrection; other evidence retained; revision 2 resubmitted."},
+    {"id":"M02-003","screens":["D04","A04"],"state":"owner mismatch","recordRefs":["M02:E06:veh-m02-01","M02:E05:owner-auth-m02-v1","M02:E07:u-pending_veh-m02-01"],"rule":"Authorization required; capacity excludes driver."},
+    {"id":"M02-004","screens":["A04","D05"],"state":"shared registration","recordRefs":["M01:E06:veh-demo-01","M01:E07:u-driver_veh-demo-01","M01:E07:u-duty_veh-demo-01"],"rule":"Separate approval for each driver; no shared duty."},
+    {"id":"M02-005","screens":["D05"],"state":"approved","recordRefs":["M01:E03:u-driver","M01:E07:u-driver_veh-demo-01"],"rule":"Driver dashboard still checks pass and duty eligibility."},
+    {"id":"M02-006","screens":["D05"],"state":"reasoned rejection and reopen","recordRefs":["M01:E04:u-pending"],"override":"Final rejection retains passenger access; authorized staff can reopen the same UID."},
+    {"id":"M02-007","screens":["D06"],"state":"30-day and 7-day warnings","recordRefs":["M02:E05:licence-aman-approved"],"clockDates":["2026-11-13","2026-12-06"]},
+    {"id":"M02-008","screens":["D06","A03"],"state":"early renewal pending","recordRefs":["M02:E05:licence-aman-approved","M02:E05:licence-aman-renewal"],"rule":"Old approval survives review only until old expiry."},
+    {"id":"M02-009","screens":["D06"],"state":"expired licence","recordRefs":["M02:E05:licence-aman-approved"],"clockDate":"2026-12-14","rule":"New work blocked across vehicles; underway ride may finish."},
+    {"id":"M02-010","screens":["D02","D03","D04","D05","D06","A03","A04"],"state":"loading, offline and upload/review error","override":"Bounded loading; no authoritative offline mutation; preserve draft or current approval on failure."},
+    {"id":"M02-011","screens":["D05","D06","A03","A04"],"state":"suspended or restricted","recordRefs":["M01:E03:u-blocked","M01:E28:restriction-demo-01"],"rule":"No new work; existing bookings are not auto-cancelled."}
+  ]
+}

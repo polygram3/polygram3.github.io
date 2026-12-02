@@ -1,0 +1,75 @@
+{
+  "scenarioId": "M01-005",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Invalid OTP",
+  "screenIds": [
+    "S02"
+  ],
+  "journeyIds": [
+    "J01"
+  ],
+  "entityIds": [],
+  "userRole": "guest",
+  "businessRuleState": {
+    "decisionIds": [
+      "D03"
+    ],
+    "description": "Invalid code; remain at code entry"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "invalidOtp",
+    "authSession": "none",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S02": "Invalid code; remain at code entry"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S02",
+      "nodeId": "37:112",
+      "variant": "invalid code",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-112"
+    },
+    {
+      "screenId": "S02",
+      "nodeId": "39:435",
+      "variant": "English code sent",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=39-435"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R01",
+    "D03"
+  ],
+  "accessCapabilities": [
+    "public entry and authentication only"
+  ],
+  "startingApplicationState": "invalidOtp",
+  "availableActions": [
+    "retry code",
+    "edit number"
+  ],
+  "expectedTransitions": "S02→S02",
+  "outcomes": {
+    "success": "Invalid code; remain at code entry",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

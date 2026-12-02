@@ -1,0 +1,27 @@
+# M01 Figma execution plan — Phase 6B handoff
+
+**Planning only.** No product frame is created in Phase 6A. Use the existing [SafarSaathi file](https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi) and its three pages: `00 • Overview and foundations`, `01 • Component library`, `02 • Wireframe workbench`. Read the conventions in [wireframe architecture](FIGMA_WIREFRAME_ARCHITECTURE.md) and [prototype conventions](FIGMA_PROTOTYPE_CONVENTIONS.md). Build M01 Android frames in workbench section `31:44`, M01 admin A01 in `31:47`, M01/M14 state variants in `31:50`, and route annotations in `31:41`. Leave high-fidelity section `31:53` empty. Reuse the 16 component families from page `01`; do not add a page or rename an inventory screen.
+
+Frame naming is `[screen ID] · [short title] · [scenario ID] · [state]`. Figma node IDs cannot be predetermined; record the actual node ID after creating each frame. The `frame ID` in this table is the preserved **screen ID**, not a fabricated Figma node ID. Each frame caption includes `Planning/scenarios/M01/M01-###.json`, `scenarioVersion: 1`, and canonical record refs. `EXT` labels are external surfaces with a return path.
+
+| Construction order / screen ID and frame name seed | Scenario variants and component reuse | Data and prototype links | Validation before next step |
+| --- | --- | --- | --- |
+| 1. **S01 · Launch** | M01-001 English, 002 Hindi, 003 returning, 010 invalid session; App bar, Selection control, Button, Loading/Error | `sim.deviceLocale`, E01.preferredLanguage, `sim.authSession`, copy keys; Continue→S02/S03/P01/D01, Privacy→EXT | Locale fallback, no private content during check, Hindi fit and startup retry. |
+| 2. **S02 · Phone OTP** | M01-001,002,004–010,022; Text input, Selection control, Status label, Button, Loading/Error | `sim.phoneDisplayToken`, `sim.challengeState`, `sim.authResult`; verify→S03/P01 or guarded D01; resend→S02 state, Back→S01 | No real phone/code, no invented timeout, distinct invalid/expired/rate/offline labels, no route before Auth. |
+| 3. **S03 · Name setup** | M01-002; Text input, Button, Error | E02 absence, `sim.enteredName`; Save→P01, failure→S03 | Empty trimmed name blocked, Hindi fit, save does not imply success before result. |
+| 4. **S05 · Role switch** | M01-011–016,023; Bottom sheet, Dialog, Status label, Approval/Error | E03/E04/E07/E09 and simulated authoritative active-work projection; P01→D02/D05/D01; D01→P01 only after break; underway→D13 | Passenger remains available, approved is not work grant, break failure and Back preserve source, restricted state cannot slip to D01. |
+| 5. **S09 · Language/settings** | M01-021,023; App bar, Selection control, List item, Button, Error | E01.preferredLanguage, E32 URL/contact placeholders; Save→origin; privacy/help/deletion→EXT | English/Hindi label coverage, active context preserved, missing approved URL state visible. |
+| 6. **A01 · Staff sign-in** | M01-019,020,024,025; Text input, Button, Loading/Error, Status label | E01/E36 and `sim.staffEmailToken`; valid→A02; reset→EXT email; denied→A01 | English only, enabled E36 checked, expired/disabled states and browser Back guard. |
+| 7. **S04 · Permission task (M14 support)** | M01-017,018; Permission state, Button | `sim.permission`; passenger manual→P02; driver settings→EXT→D10 | No mandatory launch request; denial does not grant duty or block passenger access. |
+| 8. **S07 · Current-state resolver (M14 support)** | M01-022; Loading/Error, Button | `sim.deepLinkTarget` and Auth/server resolution; missing session→S02, safe current target after recheck | Old push cannot revive an action; no private detail pre-auth. |
+| 9. **Connections and review** | Connect approved outcomes with `On click → Navigate to`, overlays with `Open overlay`, local states with `Change to`, Back with `Back` | Label hotspots `[action] → [destination]`; use explicit outcome frames for server/Auth races | Trace every scenario route, compare frame captions to JSON/version, inspect English/Hindi, keyboard/touch target and denial variants. |
+
+Destination links to P01, D01, D02, D05, D10, D13, P02 and A02 may use labeled boundary stubs or annotations until those modules build their product frames. Such stubs have no new screen IDs and never count as completed product wireframes. `S04` and `S07` remain M14-owned. Demo nodes `32:2`, `32:18`, `32:33` remain demonstrations.
+
+## Dataset-to-frame update procedure
+
+Figma text and variants are reviewed snapshots of JSON, **not live JSON bindings**. For a change, update `canonical-records.json` once or the relevant scenario's `presentationFixture`, increment affected `scenarioVersion`, locate all scenario IDs and field references in [mapping](M01_SCREEN_DATA_MAPPING.md), then locate exact node IDs from scenario `figmaRefs` and [registry](FIGMA_SCREEN_REGISTRY.md). Update component instance overrides and outcome connections in Figma, record the new version/review date in captions and registry, and visually compare both languages. Do not put records inside multiple scenario files. The Phase 6A `figmaRefs` arrays are empty because no product frames exist yet.
+
+## Phase 6B readiness conditions
+
+The M01 planning packet is ready for editable low-fidelity construction with preserved IDs, deterministic data, bilingual copy keys and a guarded route plan. Product sign-off remains pending. Full Assamese content, provider-specific OTP limits, approved hosted links/contact and policy copy are explicit follow-up inputs; they do not justify inventing new frames now.

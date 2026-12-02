@@ -1,0 +1,336 @@
+{
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "canonicalDatasetVersion": 1,
+  "featureModuleId": "M01",
+  "serverNow": "2026-11-13T08:00:00Z",
+  "notes": [
+    "All identities and IDs are synthetic. No telephone numbers, OTP codes, passwords, Aadhaar data or production Firebase values are present.",
+    "E06 vehicle ID and registration are non-real design placeholders; server HMAC generation is not simulated.",
+    "E32 example.invalid URLs are inert and unapproved."
+  ],
+  "records": {
+    "E01": {
+      "u-new": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-new",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "hi",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-pass": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-pass",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-pending": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-pending",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "hi",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-driver": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-driver",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-duty": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-duty",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-blocked": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-blocked",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-staff": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-staff",
+        "authProvider": "password",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-staff-disabled": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-staff-disabled",
+        "authProvider": "password",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-restricted": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-restricted",
+        "authProvider": "phone",
+        "accessStatus": "restricted",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-underway": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-underway",
+        "authProvider": "phone",
+        "accessStatus": "active",
+        "preferredLanguage": "en",
+        "createdAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E02": {
+      "u-pass": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-pass",
+        "displayName": "Mira Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-pending": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-pending",
+        "displayName": "Nila Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-driver": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-driver",
+        "displayName": "Aman Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-duty": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-duty",
+        "displayName": "Ravi Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-blocked": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-blocked",
+        "displayName": "Tara Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-restricted": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-restricted",
+        "displayName": "Kiran Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-underway": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-underway",
+        "displayName": "Dev Example",
+        "createdAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E03": {
+      "u-pending": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-pending",
+        "personStatus": "pending",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-driver": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-driver",
+        "personStatus": "approved",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-duty": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-duty",
+        "personStatus": "approved",
+        "createdAt": "2026-11-13T08:00:00Z",
+        "activeShiftId": "shift-demo-01"
+      },
+      "u-blocked": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-blocked",
+        "personStatus": "suspended",
+        "createdAt": "2026-11-13T08:00:00Z",
+        "restrictionId": "restriction-demo-01"
+      },
+      "u-underway": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-underway",
+        "personStatus": "approved",
+        "activeShiftId": "shift-demo-02",
+        "createdAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E04": {
+      "u-pending": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "driverId": "u-pending",
+        "status": "pending",
+        "revision": 1,
+        "createdAt": "2026-11-13T08:00:00Z",
+        "submittedAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E06": {
+      "veh-demo-01": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "vehicleId": "veh-demo-01",
+        "registrationKey": "registration-demo-01",
+        "registrationNumber": "DEMO-VEHICLE-01",
+        "type": "eRickshaw",
+        "ownerName": "Example Owner",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "veh-demo-02": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "vehicleId": "veh-demo-02",
+        "registrationKey": "registration-demo-02",
+        "registrationNumber": "DEMO-VEHICLE-02",
+        "type": "eRickshaw",
+        "ownerName": "Example Owner Two",
+        "createdAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E07": {
+      "u-driver_veh-demo-01": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "driverId": "u-driver",
+        "vehicleId": "veh-demo-01",
+        "status": "approved",
+        "capacity": 3,
+        "createdAt": "2026-11-13T08:00:00Z",
+        "reviewedAt": "2026-11-13T08:00:00Z"
+      },
+      "u-duty_veh-demo-01": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "driverId": "u-duty",
+        "vehicleId": "veh-demo-01",
+        "status": "approved",
+        "capacity": 3,
+        "createdAt": "2026-11-13T08:00:00Z",
+        "reviewedAt": "2026-11-13T08:00:00Z"
+      },
+      "u-underway_veh-demo-02": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "driverId": "u-underway",
+        "vehicleId": "veh-demo-02",
+        "status": "approved",
+        "capacity": 3,
+        "createdAt": "2026-11-13T08:00:00Z",
+        "reviewedAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E09": {
+      "shift-demo-01": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "driverId": "u-duty",
+        "vehicleId": "veh-demo-01",
+        "startedAt": "2026-11-13T07:00:00Z",
+        "endsAt": "2026-11-13T19:00:00Z",
+        "status": "onDuty"
+      },
+      "shift-demo-02": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "driverId": "u-underway",
+        "vehicleId": "veh-demo-02",
+        "startedAt": "2026-11-13T07:00:00Z",
+        "endsAt": "2026-11-13T19:00:00Z",
+        "status": "busy"
+      }
+    },
+    "E28": {
+      "restriction-demo-01": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "targetType": "driver",
+        "targetId": "u-blocked",
+        "status": "active",
+        "reason": "Synthetic access test",
+        "createdBy": "u-staff",
+        "createdAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E30": {
+      "deletion-demo-01": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-restricted",
+        "status": "restricted",
+        "requestedAt": "2026-11-12T08:00:00Z",
+        "channel": "hosted",
+        "ownershipVerifiedAt": "2026-11-13T08:00:00Z",
+        "restrictionsAppliedAt": "2026-11-13T08:00:00Z"
+      }
+    },
+    "E32": {
+      "support": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "contactChannel": "Example support contact pending approval",
+        "privacyUrl": "https://example.invalid/privacy",
+        "helpUrl": "https://example.invalid/help",
+        "deletionUrl": "https://example.invalid/delete-request",
+        "contentVersion": "DEMO-UNAPPROVED"
+      }
+    },
+    "E36": {
+      "u-staff": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-staff",
+        "role": "admin",
+        "enabled": true,
+        "provisionedBy": "client-demo",
+        "createdAt": "2026-11-13T08:00:00Z"
+      },
+      "u-staff-disabled": {
+        "schemaVersion": 1,
+        "updatedAt": "2026-11-13T08:00:00Z",
+        "uid": "u-staff-disabled",
+        "role": "admin",
+        "enabled": false,
+        "provisionedBy": "client-demo",
+        "createdAt": "2026-11-13T08:00:00Z"
+      }
+    }
+  }
+}

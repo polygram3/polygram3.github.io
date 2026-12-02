@@ -1,0 +1,85 @@
+{
+  "scenarioId": "M01-018",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Driver GPS denied",
+  "screenIds": [
+    "S04"
+  ],
+  "journeyIds": [
+    "J05"
+  ],
+  "entityIds": [
+    "E01",
+    "E03"
+  ],
+  "userRole": "driver",
+  "businessRuleState": {
+    "decisionIds": [
+      "D12",
+      "D13"
+    ],
+    "description": "Duty blocked until GPS check"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-driver",
+    "E03/u-driver"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "driverGpsDenied",
+    "authSession": "valid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "denied",
+      "gps": "off",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S04": "Duty blocked until GPS check"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S04",
+      "nodeId": "38:354",
+      "variant": "driver GPS denied",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=38-354"
+    },
+    {
+      "screenId": "S04",
+      "nodeId": "38:359",
+      "variant": "Hindi localization review",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=38-359"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R09",
+    "R10",
+    "D12",
+    "D13"
+  ],
+  "accessCapabilities": [
+    "passenger access",
+    "driver mode subject to current work eligibility"
+  ],
+  "startingApplicationState": "driverGpsDenied",
+  "availableActions": [
+    "open OS settings",
+    "return to duty readiness"
+  ],
+  "expectedTransitions": "D10→S04→EXT→D10",
+  "outcomes": {
+    "success": "Duty blocked until GPS check",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

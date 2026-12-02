@@ -1,0 +1,8 @@
+<resources>
+    <string name="m05_confirm_drop">নমাৰ ঠাই নিশ্চিত কৰক</string>
+    <string name="m05_home_book_ride">আপোনাৰ যাত্ৰা বুক কৰক</string>
+    <string name="m05_home_ride_hint">ওচৰৰ বাহন বিচাৰি গন্তব্যস্থানলৈ যাওক</string>
+    <string name="m05_home_current_location">আপোনাৰ বৰ্তমানৰ স্থান</string>
+    <string name="m05_home_pinned_on_map">মানচিত্ৰত বাছনি কৰা স্থান</string>
+    <string name="m05_home_expand_map">মানচিত্ৰ ডাঙৰ কৰক</string>
+</resources>

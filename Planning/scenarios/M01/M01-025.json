@@ -1,0 +1,80 @@
+{
+  "scenarioId": "M01-025",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Staff session expired",
+  "screenIds": [
+    "A01"
+  ],
+  "journeyIds": [
+    "J11"
+  ],
+  "entityIds": [
+    "E01",
+    "E36"
+  ],
+  "userRole": "admin",
+  "businessRuleState": {
+    "decisionIds": [
+      "D23",
+      "D42",
+      "D53"
+    ],
+    "description": "Session expired; sign in again before A02"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-staff",
+    "E36/u-staff"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "staffSessionExpired",
+    "authSession": "invalid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    },
+    "staffEmailToken": "staff@example.invalid",
+    "passwordEntryState": "empty"
+  },
+  "expectedUiState": {
+    "A01": "Session expired; sign in again before A02"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "A01",
+      "nodeId": "37:299",
+      "variant": "session expired",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-299"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R20",
+    "D23",
+    "D42",
+    "D53"
+  ],
+  "accessCapabilities": [
+    "public entry and authentication only"
+  ],
+  "startingApplicationState": "staffSessionExpired",
+  "availableActions": [
+    "sign in again"
+  ],
+  "expectedTransitions": "protected URL→A01→A02 after reauthentication",
+  "outcomes": {
+    "success": "Session expired; sign in again before A02",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903563621676",
+    "project_id": "safarsaathi-ridepooling",
+    "storage_bucket": "safarsaathi-ridepooling.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903563621676:android:48b5a80f6ba472ea082889",
+        "android_client_info": {
+          "package_name": "com.safarsaathi.rides"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4cAkOVRisODxUDKBE0T5OqqxQcPIyLbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

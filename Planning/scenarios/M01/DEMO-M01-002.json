@@ -1,0 +1,22 @@
+{
+  "scenarioId": "DEMO-M01-002",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "screenIds": ["A01"],
+  "entityIds": ["E01", "E36"],
+  "userRole": "admin",
+  "businessRuleState": {
+    "decisionIds": ["D42", "D53"],
+    "description": "An individually provisioned English-language staff account is enabled."
+  },
+  "syntheticRecords": {
+    "E01": [{"schemaVersion": 1, "uid": "demo-staff-001", "authProvider": "password", "accessStatus": "active", "createdAt": "2026-11-13T07:00:00Z", "updatedAt": "2026-11-13T07:00:00Z"}],
+    "E36": [{"schemaVersion": 1, "uid": "demo-staff-001", "role": "admin", "enabled": true, "provisionedBy": "demo-client-owner", "createdAt": "2026-11-13T07:00:00Z", "updatedAt": "2026-11-13T07:00:00Z"}]
+  },
+  "presentationFixture": {"staffDisplayLabel": "Maya Dutta"},
+  "expectedUiState": {"A01": "Individual staff access; English admin shell"},
+  "figmaRefs": [{"screenId": "A01", "nodeId": "32:33", "variant": "demo shell, not a completed A01 frame", "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=32-33"}],
+  "assumptions": ["Maya Dutta is a synthetic presentation label, not an E36 schema field."],
+  "sourceRefs": ["D42", "D53", "E01", "E36", "M01"]
+}

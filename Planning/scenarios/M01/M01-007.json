@@ -1,0 +1,70 @@
+{
+  "scenarioId": "M01-007",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "OTP rate limited",
+  "screenIds": [
+    "S02"
+  ],
+  "journeyIds": [
+    "J01"
+  ],
+  "entityIds": [],
+  "userRole": "guest",
+  "businessRuleState": {
+    "decisionIds": [
+      "D03"
+    ],
+    "description": "Provider rate block; no access"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "rateLimited",
+    "authSession": "none",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S02": "Provider rate block; no access"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S02",
+      "nodeId": "37:118",
+      "variant": "rate limited",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-118"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R01",
+    "D03"
+  ],
+  "accessCapabilities": [
+    "public entry and authentication only"
+  ],
+  "startingApplicationState": "rateLimited",
+  "availableActions": [
+    "wait",
+    "edit number",
+    "back"
+  ],
+  "expectedTransitions": "S02→S02/S01",
+  "outcomes": {
+    "success": "Provider rate block; no access",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

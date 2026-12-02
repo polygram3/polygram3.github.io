@@ -1,0 +1,121 @@
+{
+  "scenarioId": "M01-002",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "New Hindi user completes identity",
+  "screenIds": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "journeyIds": [
+    "J01"
+  ],
+  "entityIds": [
+    "E01",
+    "E32"
+  ],
+  "userRole": "passenger",
+  "businessRuleState": {
+    "decisionIds": [
+      "D02",
+      "D03"
+    ],
+    "description": "Hindi OTP then required name"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-new",
+    "E32/support"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "validOtpNameMissing",
+    "authSession": "valid",
+    "connectivity": "online",
+    "selectedLanguage": "hi",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    },
+    "enteredName": "Example New Passenger"
+  },
+  "expectedUiState": {
+    "S01": "Hindi OTP then required name",
+    "S02": "Hindi OTP then required name",
+    "S03": "Hindi OTP then required name"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S03",
+      "nodeId": "37:54",
+      "variant": "Hindi name setup",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-54"
+    },
+    {
+      "screenId": "S01",
+      "nodeId": "37:87",
+      "variant": "Hindi first launch",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-87"
+    },
+    {
+      "screenId": "S02",
+      "nodeId": "37:94",
+      "variant": "Hindi code sent",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-94"
+    },
+    {
+      "screenId": "S03",
+      "nodeId": "37:129",
+      "variant": "name required",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-129"
+    },
+    {
+      "screenId": "S03",
+      "nodeId": "38:332",
+      "variant": "English localization review",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=38-332"
+    },
+    {
+      "screenId": "S02",
+      "nodeId": "39:441",
+      "variant": "Hindi phone entry",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=39-441"
+    },
+    {
+      "screenId": "S03",
+      "nodeId": "39:453",
+      "variant": "name save failed",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=39-453"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R01",
+    "R22",
+    "D02",
+    "D03"
+  ],
+  "accessCapabilities": [
+    "passenger access",
+    "own account and application entry"
+  ],
+  "startingApplicationState": "validOtpNameMissing",
+  "availableActions": [
+    "request OTP",
+    "verify",
+    "save name"
+  ],
+  "expectedTransitions": "S02→S03→P01",
+  "outcomes": {
+    "success": "Hindi OTP then required name",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

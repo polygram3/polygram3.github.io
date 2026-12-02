@@ -1,0 +1,83 @@
+{
+  "scenarioId": "M01-017",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Passenger location denied",
+  "screenIds": [
+    "S04"
+  ],
+  "journeyIds": [
+    "J01"
+  ],
+  "entityIds": [
+    "E01",
+    "E02"
+  ],
+  "userRole": "passenger",
+  "businessRuleState": {
+    "decisionIds": [
+      "D12"
+    ],
+    "description": "Manual pickup route"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-pass",
+    "E02/u-pass"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "passengerLocationDenied",
+    "authSession": "valid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "denied",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S04": "Manual pickup route"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S04",
+      "nodeId": "38:344",
+      "variant": "passenger location denied",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=38-344"
+    },
+    {
+      "screenId": "S04",
+      "nodeId": "38:349",
+      "variant": "Hindi localization review",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=38-349"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "R09",
+    "R18",
+    "D12"
+  ],
+  "accessCapabilities": [
+    "passenger access",
+    "own account and application entry"
+  ],
+  "startingApplicationState": "passengerLocationDenied",
+  "availableActions": [
+    "choose manual pickup",
+    "open OS settings"
+  ],
+  "expectedTransitions": "P01/P02→S04→P02",
+  "outcomes": {
+    "success": "Manual pickup route",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

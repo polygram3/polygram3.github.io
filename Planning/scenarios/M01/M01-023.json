@@ -1,0 +1,90 @@
+{
+  "scenarioId": "M01-023",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "scenarioName": "Verified deletion restriction",
+  "screenIds": [
+    "S05",
+    "S09"
+  ],
+  "journeyIds": [
+    "J01",
+    "J04"
+  ],
+  "entityIds": [
+    "E01",
+    "E02",
+    "E30",
+    "E32"
+  ],
+  "userRole": "passenger",
+  "businessRuleState": {
+    "decisionIds": [
+      "D52",
+      "D43"
+    ],
+    "description": "No new work; hosted request link"
+  },
+  "syntheticRecords": {},
+  "canonicalDataset": "canonical-records.json",
+  "canonicalRecordRefs": [
+    "E01/u-restricted",
+    "E02/u-restricted",
+    "E30/deletion-demo-01",
+    "E32/support"
+  ],
+  "presentationFixture": {
+    "serverNow": "2026-11-13T08:00:00Z",
+    "deviceTime": "2026-11-13T13:30:00+05:30",
+    "state": "restrictedDeletion",
+    "authSession": "valid",
+    "connectivity": "online",
+    "selectedLanguage": "en",
+    "phoneDisplayToken": "•••• •• 01",
+    "permission": {
+      "location": "notRequested",
+      "gps": "unknown",
+      "notifications": "notRequested"
+    }
+  },
+  "expectedUiState": {
+    "S05": "No new work; hosted request link",
+    "S09": "No new work; hosted request link"
+  },
+  "figmaRefs": [
+    {
+      "screenId": "S05",
+      "nodeId": "37:212",
+      "variant": "restricted account",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-212"
+    },
+    {
+      "screenId": "S09",
+      "nodeId": "37:227",
+      "variant": "restricted account",
+      "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=37-227"
+    }
+  ],
+  "assumptions": [
+    "Simulated Auth, device and connectivity values are presentation inputs, not Phase 4 persisted fields."
+  ],
+  "sourceRefs": [
+    "D52",
+    "D43"
+  ],
+  "accessCapabilities": [
+    "existing obligation access subject to review",
+    "no new work"
+  ],
+  "startingApplicationState": "restrictedDeletion",
+  "availableActions": [
+    "open hosted request",
+    "return Passenger"
+  ],
+  "expectedTransitions": "S09→EXT; S05→P01",
+  "outcomes": {
+    "success": "No new work; hosted request link",
+    "failure": "Remain at the current safe screen or return to its guarded origin; no protected access is granted by navigation alone."
+  }
+}

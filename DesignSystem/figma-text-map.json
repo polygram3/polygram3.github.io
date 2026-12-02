@@ -1,0 +1,508 @@
+{
+  "version": 1,
+  "fileKey": "9p6Spi1u86fe978dd1f0Lm",
+  "sourceSectionId": "31:53",
+  "additionalSectionIds": ["143:1836"],
+  "defaultLanguage": "en",
+  "mappings": [
+    {
+      "nodeId": "85:505",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "85:506",
+      "key": "phoneTitle",
+      "english": "Sign in with\nyour phone",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I85:546;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "85:502",
+      "key": "phoneHint",
+      "english": "Phone number",
+      "nodeName": "Phone number label"
+    },
+    {
+      "nodeId": "I85:494;28:4",
+      "key": "requestCode",
+      "english": "Send code",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "85:509",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy heading"
+    },
+    {
+      "nodeId": "I92:571;28:4",
+      "key": "continue",
+      "english": "Continue",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "92:578",
+      "key": "launchTitle",
+      "english": "Welcome to\nSafarSaathi",
+      "nodeName": "Launch title"
+    },
+    {
+      "nodeId": "92:584",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy label"
+    },
+    {
+      "nodeId": "I92:589;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "92:603",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "92:658",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "92:659",
+      "key": "codeTitle",
+      "english": "Enter verification\ncode",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I92:670;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "I92:677;28:4",
+      "key": "verify",
+      "english": "Verify",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "92:681",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy heading"
+    },
+    {
+      "nodeId": "92:697",
+      "key": "resend",
+      "english": "Send a new code",
+      "nodeName": "Resend code action"
+    },
+    {
+      "nodeId": "92:701",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "92:702",
+      "key": "nameTitle",
+      "english": "What should we\ncall you?",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "92:714",
+      "key": "nameHint",
+      "english": "Your name",
+      "nodeName": "Phone number label"
+    },
+    {
+      "nodeId": "I92:717;28:4",
+      "key": "saveName",
+      "english": "Save name",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I92:734;28:4",
+      "key": "switchDriver",
+      "english": "Switch to Driver",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "92:744",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "92:745",
+      "key": "switchDriver",
+      "english": "Switch to Driver",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I92:769;28:4",
+      "key": "viewApplication",
+      "english": "View application status",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "92:773",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "I100:840;28:4",
+      "key": "returnToRide",
+      "english": "Return to ride",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "100:844",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:845",
+      "key": "switchPassenger",
+      "english": "Switch to Passenger",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "100:866",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "I100:884;28:4",
+      "key": "confirmBreak",
+      "english": "Go on break and switch",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "100:888",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:889",
+      "key": "switchPassenger",
+      "english": "Switch to Passenger",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I100:906;28:4",
+      "key": "applyDrive",
+      "english": "Apply to drive",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "100:910",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "I100:926;100:822",
+      "key": "applyDrive",
+      "english": "Apply to drive",
+      "nodeName": "Driver availability"
+    },
+    {
+      "nodeId": "I100:998;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "I100:1002;100:971",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Row title"
+    },
+    {
+      "nodeId": "I100:1031;100:1023",
+      "key": "english",
+      "english": "English",
+      "nodeName": "Hindi option label"
+    },
+    {
+      "nodeId": "I100:1070;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "I100:1078;100:971",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Row title"
+    },
+    {
+      "nodeId": "I100:1106;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "I100:1114;100:971",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Row title"
+    },
+    {
+      "nodeId": "100:1135",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:1136",
+      "key": "codeTitle",
+      "english": "Enter verification\ncode",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I100:1146;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "I100:1153;28:4",
+      "key": "verify",
+      "english": "Verify",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "100:1157",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy heading"
+    },
+    {
+      "nodeId": "100:1165",
+      "key": "resend",
+      "english": "Send a new code",
+      "nodeName": "Resend code action"
+    },
+    {
+      "nodeId": "I100:1348;100:1023",
+      "key": "english",
+      "english": "English",
+      "nodeName": "Hindi option label"
+    },
+    {
+      "nodeId": "100:1370",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:1371",
+      "key": "codeTitle",
+      "english": "Enter verification\ncode",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I100:1381;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "100:1392",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy heading"
+    },
+    {
+      "nodeId": "100:1409",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:1410",
+      "key": "codeTitle",
+      "english": "Enter verification\ncode",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I100:1420;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "100:1431",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy heading"
+    },
+    {
+      "nodeId": "100:1448",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:1449",
+      "key": "codeTitle",
+      "english": "Enter verification\ncode",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "I100:1459;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "100:1470",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy heading"
+    },
+    {
+      "nodeId": "100:1486",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:1487",
+      "key": "nameTitle",
+      "english": "What should we\ncall you?",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "100:1499",
+      "key": "nameHint",
+      "english": "Your name",
+      "nodeName": "Phone number label"
+    },
+    {
+      "nodeId": "100:1501",
+      "key": "nameRequired",
+      "english": "Enter your name to continue.",
+      "nodeName": "Phone help"
+    },
+    {
+      "nodeId": "I100:1502;28:8",
+      "key": "saveName",
+      "english": "Save name",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "100:1513",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "100:1514",
+      "key": "switchPassenger",
+      "english": "Switch to Passenger",
+      "nodeName": "Screen heading"
+    },
+    {
+      "nodeId": "100:1577",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "I100:1589;100:1023",
+      "key": "english",
+      "english": "English",
+      "nodeName": "Hindi option label"
+    },
+    {
+      "nodeId": "100:1616",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "I100:1627;100:1023",
+      "key": "english",
+      "english": "English",
+      "nodeName": "Hindi option label"
+    },
+    {
+      "nodeId": "100:1671",
+      "key": "privacy",
+      "english": "Privacy",
+      "nodeName": "Privacy label"
+    },
+    {
+      "nodeId": "I100:1674;85:540",
+      "key": "english",
+      "english": "English",
+      "nodeName": "English selected label"
+    },
+    {
+      "nodeId": "143:1824",
+      "key": "productName",
+      "english": "SafarSaathi",
+      "nodeName": "SafarSaathi wordmark"
+    },
+    {
+      "nodeId": "143:1825",
+      "key": "nameTitle",
+      "english": "What should we\ncall you?",
+      "nodeName": "Screen heading"
+    },
+    {"nodeId":"147:1850","key":"m02ApplyTitle","english":"Apply to drive","nodeName":"D02 heading"},
+    {"nodeId":"147:1854","key":"m02OneProfile","english":"One profile per account","nodeName":"D02 notice"},
+    {"nodeId":"I147:1886;28:4","key":"m02ContinueIdentity","english":"Continue to identity","nodeName":"D02 action"},
+    {"nodeId":"147:1863","key":"m02IdentityTitle","english":"Identity evidence","nodeName":"D03 heading"},
+    {"nodeId":"I147:1910;28:4","key":"m02SaveContinue","english":"Save and continue","nodeName":"D03 action"},
+    {"nodeId":"147:1918","key":"m02VehicleTitle","english":"Add a vehicle","nodeName":"D04 heading"},
+    {"nodeId":"I147:1930;28:4","key":"m02SubmitReview","english":"Submit for review","nodeName":"D04 action"},
+    {"nodeId":"147:1937","key":"m02StatusTitle","english":"Application status","nodeName":"D05 heading"},
+    {"nodeId":"I147:1943;28:4","key":"m02ReturnPassenger","english":"Return to Passenger","nodeName":"D05 action"},
+    {"nodeId":"147:1950","key":"m02DocumentsTitle","english":"Documents","nodeName":"D06 heading"},
+    {"nodeId":"I147:1956;28:4","key":"m02RenewLicence","english":"Renew licence","nodeName":"D06 action"},
+    {"nodeId":"147:1963","key":"m02DriverReviewTitle","english":"Driver evidence review","nodeName":"A03 heading"},
+    {"nodeId":"I147:1986;28:4","key":"m02ApprovePerson","english":"Approve person","nodeName":"A03 action"},
+    {"nodeId":"147:1975","key":"m02VehicleReviewTitle","english":"Vehicle & owner review","nodeName":"A04 heading"},
+    {"nodeId":"I147:1994;28:4","key":"m02ApproveVehicle","english":"Approve vehicle","nodeName":"A04 action"},
+    {"nodeId":"I147:2147;147:2144","key":"m02ReviewPending","english":"Review pending","nodeName":"D05 status"},
+    {"nodeId":"I147:2150;147:2144","key":"m02ExpiryWarning","english":"Expiry warning","nodeName":"D06 status"},
+    {"nodeId":"158:2345","key":"m02SaveDraft","english":"Save draft","nodeName":"D03 secondary action"},
+    {"nodeId":"158:2347","key":"m02BackStatus","english":"Back to status","nodeName":"D03 correction secondary action"},
+    {"nodeId":"158:2349","key":"m02SaveReturn","english":"Save and return","nodeName":"D04 secondary action"},
+    {"nodeId":"158:2351","key":"m02SaveReturn","english":"Save and return","nodeName":"D04 owner mismatch secondary action"},
+    {"nodeId":"147:1929","key":"m02ReturnPassenger","english":"Return to Passenger","nodeName":"D02 secondary action"},
+    {"nodeId":"I168:2791;158:2356","key":"m02ProfilePhoto","english":"Profile photo","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2803;158:2356","key":"m02LicenceFront","english":"Licence front","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2815;158:2356","key":"m02LicenceBack","english":"Licence back","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2827;158:2356","key":"m02MaskedAadhaar","english":"Masked Aadhaar","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2950;158:2356","key":"m02ProfilePhoto","english":"Profile photo","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2972;158:2356","key":"m02MaskedAadhaar","english":"Masked Aadhaar","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:3027;158:2356","key":"m02RcDocument","english":"RC document","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2894;158:2356","key":"m02ProfilePhoto","english":"Profile photo","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2905;158:2356","key":"m02LicenceFront","english":"Licence front","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2917;158:2356","key":"m02LicenceBack","english":"Licence back","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2928;158:2356","key":"m02MaskedAadhaar","english":"Masked Aadhaar","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I164:2410;158:2356","key":"m02LicenceFront","english":"Licence front","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2983;158:2356","key":"m02ProfilePhoto","english":"Profile photo","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:2994;158:2356","key":"m02LicenceFront","english":"Licence front","nodeName":"Info/DetailItem label"},
+    {"nodeId":"I168:3060;158:2356","key":"m02RcDocument","english":"RC document","nodeName":"Info/DetailItem label"}
+  ]
+}

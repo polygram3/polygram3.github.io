@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "run_id": "20261130T125848Z-m07",
+  "milestone": "M07 Android ride fulfillment",
+  "mode": "STANDARD",
+  "started_at": "2026-11-30T12:58:48Z",
+  "ended_at": "2026-11-30T13:53:54Z",
+  "status": "local_implementation_complete",
+  "skills": [
+    "dev-pipeline",
+    "figma-mcp-efficient",
+    "android-compose-modernization"
+  ],
+  "agents": [],
+  "failed_spawns": [],
+  "repair_cycles": 2,
+  "validation": [
+    {
+      "check": "Cloud Functions TypeScript build",
+      "result": "passed",
+      "detail": "npm run build"
+    },
+    {
+      "check": "Android compile, unit tests, lint, APK",
+      "result": "passed",
+      "detail": ":app:compileDebugKotlin :app:testDebugUnitTest :app:lintDebug :app:assembleDebug"
+    },
+    {
+      "check": "M07 Firebase emulator smoke",
+      "result": "passed",
+      "detail": "participant access, PIN, GPS, arrival/no-show, cancellation, completion, receipt, issues"
+    },
+    {
+      "check": "M06 Firebase emulator smoke",
+      "result": "passed",
+      "detail": "fare negotiation and booking regression"
+    },
+    {
+      "check": "M05 Firebase emulator smoke",
+      "result": "passed",
+      "detail": "discovery and request regression"
+    },
+    {
+      "check": "git diff --check",
+      "result": "passed",
+      "detail": "no whitespace errors"
+    }
+  ],
+  "usage": {
+    "input_tokens": null,
+    "cached_input_tokens": null,
+    "output_tokens": null,
+    "source": "unknown"
+  },
+  "duration_ms": 3306773,
+  "blockers": [
+    "Two-phone M07 UI, GPS recovery, external maps, and offline reconnect validation remain unverified.",
+    "D38/UQ10 retention policy approval is required before live collection.",
+    "Cloud Functions and ride-booking index require explicit release approval before deployment."
+  ]
+}

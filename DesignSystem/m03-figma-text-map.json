@@ -1,0 +1,962 @@
+{
+  "version": 1,
+  "fileKey": "9p6Spi1u86fe978dd1f0Lm",
+  "sourceSectionId": "217:1489",
+  "defaultLanguage": "en",
+  "mappings": [
+    {
+      "nodeId": "217:1581",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1582",
+      "key": "admin.serviceArea.configured.title",
+      "english": "3 service towns",
+      "nodeName": "i18n.admin.serviceArea.configured.title"
+    },
+    {
+      "nodeId": "217:1583",
+      "key": "admin.serviceArea.configured.subtitle",
+      "english": "E-rickshaw pickup and carpool routes are configured separately.",
+      "nodeName": "i18n.admin.serviceArea.configured.subtitle"
+    },
+    {
+      "nodeId": "217:1617",
+      "key": "admin.serviceArea.table.town",
+      "english": "TOWN",
+      "nodeName": "i18n.admin.serviceArea.table.town"
+    },
+    {
+      "nodeId": "217:1618",
+      "key": "admin.serviceArea.table.e-rickshaw_pickups",
+      "english": "E-RICKSHAW PICKUPS",
+      "nodeName": "i18n.admin.serviceArea.table.e-rickshaw_pickups"
+    },
+    {
+      "nodeId": "217:1619",
+      "key": "admin.serviceArea.table.carpool_routes",
+      "english": "CARPOOL ROUTES",
+      "nodeName": "i18n.admin.serviceArea.table.carpool_routes"
+    },
+    {
+      "nodeId": "217:1620",
+      "key": "admin.serviceArea.table.updated",
+      "english": "UPDATED",
+      "nodeName": "i18n.admin.serviceArea.table.updated"
+    },
+    {
+      "nodeId": "217:1641",
+      "key": "admin.serviceArea.exampleNote",
+      "english": "Service changes take effect after a confirmed save.",
+      "nodeName": "i18n.admin.serviceArea.exampleNote"
+    },
+    {
+      "nodeId": "217:1946",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1586",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1587",
+      "key": "admin.serviceArea.edit.title",
+      "english": "Edit Guwahati",
+      "nodeName": "i18n.admin.serviceArea.edit.title"
+    },
+    {
+      "nodeId": "217:1588",
+      "key": "admin.serviceArea.edit.subtitle",
+      "english": "Change service eligibility for this town; both services are independent.",
+      "nodeName": "i18n.admin.serviceArea.edit.subtitle"
+    },
+    {
+      "nodeId": "217:1703",
+      "key": "admin.serviceArea.editor.heading",
+      "english": "TOWN DETAILS",
+      "nodeName": "i18n.admin.serviceArea.editor.heading"
+    },
+    {
+      "nodeId": "217:1704",
+      "key": "admin.serviceArea.editor.description",
+      "english": "Set availability by service. One can stay enabled while the other is off.",
+      "nodeName": "i18n.admin.serviceArea.editor.description"
+    },
+    {
+      "nodeId": "217:1722",
+      "key": "admin.serviceArea.boundary.heading",
+      "english": "Town boundary",
+      "nodeName": "i18n.admin.serviceArea.boundary.heading"
+    },
+    {
+      "nodeId": "217:1723",
+      "key": "admin.serviceArea.boundary.validStatus",
+      "english": "Boundary saved  •  Version 4",
+      "nodeName": "i18n.admin.serviceArea.boundary.validStatus"
+    },
+    {
+      "nodeId": "217:1724",
+      "key": "admin.serviceArea.editor.impact",
+      "english": "Availability updates after a confirmed save.",
+      "nodeName": "i18n.admin.serviceArea.editor.impact"
+    },
+    {
+      "nodeId": "217:1725",
+      "key": "common.cancel",
+      "english": "Cancel",
+      "nodeName": "i18n.common.cancel"
+    },
+    {
+      "nodeId": "217:1729",
+      "key": "admin.serviceArea.boundary.validCaption",
+      "english": "Boundary preview",
+      "nodeName": "i18n.admin.serviceArea.boundary.validCaption"
+    },
+    {
+      "nodeId": "217:1947",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1591",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1592",
+      "key": "admin.serviceArea.saving.title",
+      "english": "Saving changes",
+      "nodeName": "i18n.admin.serviceArea.saving.title"
+    },
+    {
+      "nodeId": "217:1593",
+      "key": "admin.serviceArea.saving.subtitle",
+      "english": "Keeping the existing eligibility until this save is confirmed.",
+      "nodeName": "i18n.admin.serviceArea.saving.subtitle"
+    },
+    {
+      "nodeId": "217:1644",
+      "key": "admin.serviceArea.table.town",
+      "english": "TOWN",
+      "nodeName": "i18n.admin.serviceArea.table.town"
+    },
+    {
+      "nodeId": "217:1645",
+      "key": "admin.serviceArea.table.e-rickshaw_pickups",
+      "english": "E-RICKSHAW PICKUPS",
+      "nodeName": "i18n.admin.serviceArea.table.e-rickshaw_pickups"
+    },
+    {
+      "nodeId": "217:1646",
+      "key": "admin.serviceArea.table.carpool_routes",
+      "english": "CARPOOL ROUTES",
+      "nodeName": "i18n.admin.serviceArea.table.carpool_routes"
+    },
+    {
+      "nodeId": "217:1647",
+      "key": "admin.serviceArea.table.updated",
+      "english": "UPDATED",
+      "nodeName": "i18n.admin.serviceArea.table.updated"
+    },
+    {
+      "nodeId": "217:1948",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1596",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1597",
+      "key": "admin.serviceArea.empty.header",
+      "english": "No service towns yet",
+      "nodeName": "i18n.admin.serviceArea.empty.header"
+    },
+    {
+      "nodeId": "217:1598",
+      "key": "admin.serviceArea.empty.subtitle",
+      "english": "Add a town to begin configuring the pilot service area.",
+      "nodeName": "i18n.admin.serviceArea.empty.subtitle"
+    },
+    {
+      "nodeId": "217:1766",
+      "key": "admin.serviceArea.empty.title",
+      "english": "Set up your first service town",
+      "nodeName": "i18n.admin.serviceArea.empty.title"
+    },
+    {
+      "nodeId": "217:1767",
+      "key": "admin.serviceArea.empty.detail",
+      "english": "A town can allow e-rickshaw pickups, carpool routes, or both.",
+      "nodeName": "i18n.admin.serviceArea.empty.detail"
+    },
+    {
+      "nodeId": "217:1770",
+      "key": "admin.serviceArea.empty.footnote",
+      "english": "Town eligibility appears after staff adds a service area.",
+      "nodeName": "i18n.admin.serviceArea.empty.footnote"
+    },
+    {
+      "nodeId": "217:1949",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1601",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1602",
+      "key": "admin.serviceArea.error.title",
+      "english": "Changes not saved",
+      "nodeName": "i18n.admin.serviceArea.error.title"
+    },
+    {
+      "nodeId": "217:1603",
+      "key": "admin.serviceArea.error.subtitle",
+      "english": "Your existing town settings remain in place. Review and retry.",
+      "nodeName": "i18n.admin.serviceArea.error.subtitle"
+    },
+    {
+      "nodeId": "217:1668",
+      "key": "admin.serviceArea.table.town",
+      "english": "TOWN",
+      "nodeName": "i18n.admin.serviceArea.table.town"
+    },
+    {
+      "nodeId": "217:1669",
+      "key": "admin.serviceArea.table.e-rickshaw_pickups",
+      "english": "E-RICKSHAW PICKUPS",
+      "nodeName": "i18n.admin.serviceArea.table.e-rickshaw_pickups"
+    },
+    {
+      "nodeId": "217:1670",
+      "key": "admin.serviceArea.table.carpool_routes",
+      "english": "CARPOOL ROUTES",
+      "nodeName": "i18n.admin.serviceArea.table.carpool_routes"
+    },
+    {
+      "nodeId": "217:1671",
+      "key": "admin.serviceArea.table.updated",
+      "english": "UPDATED",
+      "nodeName": "i18n.admin.serviceArea.table.updated"
+    },
+    {
+      "nodeId": "217:1950",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1606",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1607",
+      "key": "admin.serviceArea.invalid.title",
+      "english": "Check the town details",
+      "nodeName": "i18n.admin.serviceArea.invalid.title"
+    },
+    {
+      "nodeId": "217:1608",
+      "key": "admin.serviceArea.invalid.subtitle",
+      "english": "A town name and a valid boundary are required before saving.",
+      "nodeName": "i18n.admin.serviceArea.invalid.subtitle"
+    },
+    {
+      "nodeId": "217:1731",
+      "key": "admin.serviceArea.editor.heading",
+      "english": "TOWN DETAILS",
+      "nodeName": "i18n.admin.serviceArea.editor.heading"
+    },
+    {
+      "nodeId": "217:1732",
+      "key": "admin.serviceArea.editor.description",
+      "english": "Set availability by service. One can stay enabled while the other is off.",
+      "nodeName": "i18n.admin.serviceArea.editor.description"
+    },
+    {
+      "nodeId": "217:1750",
+      "key": "admin.serviceArea.boundary.heading",
+      "english": "Town boundary",
+      "nodeName": "i18n.admin.serviceArea.boundary.heading"
+    },
+    {
+      "nodeId": "217:1751",
+      "key": "admin.serviceArea.boundary.invalidStatus",
+      "english": "No valid boundary provided",
+      "nodeName": "i18n.admin.serviceArea.boundary.invalidStatus"
+    },
+    {
+      "nodeId": "217:1752",
+      "key": "admin.serviceArea.invalid.impact",
+      "english": "Nothing is saved until the boundary passes validation.",
+      "nodeName": "i18n.admin.serviceArea.invalid.impact"
+    },
+    {
+      "nodeId": "217:1753",
+      "key": "common.cancel",
+      "english": "Cancel",
+      "nodeName": "i18n.common.cancel"
+    },
+    {
+      "nodeId": "217:1757",
+      "key": "admin.serviceArea.boundary.invalidCaption",
+      "english": "Add a valid town polygon before saving.",
+      "nodeName": "i18n.admin.serviceArea.boundary.invalidCaption"
+    },
+    {
+      "nodeId": "217:1951",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1611",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1612",
+      "key": "admin.serviceArea.loading.title",
+      "english": "Loading service towns",
+      "nodeName": "i18n.admin.serviceArea.loading.title"
+    },
+    {
+      "nodeId": "217:1613",
+      "key": "admin.serviceArea.loading.subtitle",
+      "english": "Retrieving the latest town configuration for this staff session.",
+      "nodeName": "i18n.admin.serviceArea.loading.subtitle"
+    },
+    {
+      "nodeId": "217:1772",
+      "key": "admin.serviceArea.loading.heading",
+      "english": "Fetching current service eligibility",
+      "nodeName": "i18n.admin.serviceArea.loading.heading"
+    },
+    {
+      "nodeId": "217:1773",
+      "key": "admin.serviceArea.loading.detail",
+      "english": "Town settings appear here after they are checked.",
+      "nodeName": "i18n.admin.serviceArea.loading.detail"
+    },
+    {
+      "nodeId": "217:1777",
+      "key": "admin.serviceArea.loading.staffGate",
+      "english": "Restricted to authorized staff. Changes are unavailable while loading.",
+      "nodeName": "i18n.admin.serviceArea.loading.staffGate"
+    },
+    {
+      "nodeId": "217:1952",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1794",
+      "key": "admin.serviceArea.permission.eyebrow",
+      "english": "SERVICE AREA CONTROL  /  STAFF ACCESS",
+      "nodeName": "i18n.admin.serviceArea.permission.eyebrow"
+    },
+    {
+      "nodeId": "217:1795",
+      "key": "admin.serviceArea.permission.title",
+      "english": "Staff access required",
+      "nodeName": "i18n.admin.serviceArea.permission.title"
+    },
+    {
+      "nodeId": "217:1796",
+      "key": "admin.serviceArea.permission.subtitle",
+      "english": "Sign in with an authorized staff account to view or change town settings.",
+      "nodeName": "i18n.admin.serviceArea.permission.subtitle"
+    },
+    {
+      "nodeId": "217:1800",
+      "key": "admin.serviceArea.permission.body",
+      "english": "Your staff session has ended",
+      "nodeName": "i18n.admin.serviceArea.permission.body"
+    },
+    {
+      "nodeId": "217:1801",
+      "key": "admin.serviceArea.permission.detail",
+      "english": "Town settings stay protected until your staff role is verified again.",
+      "nodeName": "i18n.admin.serviceArea.permission.detail"
+    },
+    {
+      "nodeId": "217:1953",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1988",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "217:1845",
+      "key": "passenger.pickupTown.searchLabel",
+      "english": "SEARCH ENABLED TOWNS",
+      "nodeName": "i18n.passenger.pickupTown.searchLabel"
+    },
+    {
+      "nodeId": "217:1854",
+      "key": "passenger.pickupTown.filterNote",
+      "english": "2 towns allow e-rickshaw pickup. Carpool-only towns are hidden.",
+      "nodeName": "i18n.passenger.pickupTown.filterNote"
+    },
+    {
+      "nodeId": "217:1855",
+      "key": "passenger.pickupTown.manualHelp",
+      "english": "No GPS? You can still choose a pickup town manually.",
+      "nodeName": "i18n.passenger.pickupTown.manualHelp"
+    },
+    {
+      "nodeId": "217:1861",
+      "key": "passenger.pickupArea.mapTitle",
+      "english": "PICKUP AREA",
+      "nodeName": "i18n.passenger.pickupArea.mapTitle"
+    },
+    {
+      "nodeId": "217:1864",
+      "key": "passenger.pickupArea.mapCaption",
+      "english": "Your selected pickup is outside the enabled town.",
+      "nodeName": "i18n.passenger.pickupArea.mapCaption"
+    },
+    {
+      "nodeId": "217:1872",
+      "key": "passenger.pickupTown.manualSearchLabel",
+      "english": "CHOOSE AN ENABLED TOWN",
+      "nodeName": "i18n.passenger.pickupTown.manualSearchLabel"
+    },
+    {
+      "nodeId": "217:1881",
+      "key": "passenger.pickupTown.manualHint",
+      "english": "Choose the exact pickup pin next, then add your destination.",
+      "nodeName": "i18n.passenger.pickupTown.manualHint"
+    },
+    {
+      "nodeId": "217:1896",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "217:1897",
+      "key": "admin.serviceArea.new.title",
+      "english": "Add a service town",
+      "nodeName": "i18n.admin.serviceArea.new.title"
+    },
+    {
+      "nodeId": "217:1898",
+      "key": "admin.serviceArea.new.subtitle",
+      "english": "Name the town, define its area, then enable each service separately.",
+      "nodeName": "i18n.admin.serviceArea.new.subtitle"
+    },
+    {
+      "nodeId": "217:1901",
+      "key": "admin.serviceArea.editor.heading",
+      "english": "TOWN DETAILS",
+      "nodeName": "i18n.admin.serviceArea.editor.heading"
+    },
+    {
+      "nodeId": "217:1902",
+      "key": "admin.serviceArea.editor.description",
+      "english": "Set availability by service. One can stay enabled while the other is off.",
+      "nodeName": "i18n.admin.serviceArea.editor.description"
+    },
+    {
+      "nodeId": "217:1907",
+      "key": "admin.serviceArea.boundary.heading",
+      "english": "Town boundary",
+      "nodeName": "i18n.admin.serviceArea.boundary.heading"
+    },
+    {
+      "nodeId": "217:1908",
+      "key": "admin.serviceArea.boundary.emptyStatus",
+      "english": "No boundary defined",
+      "nodeName": "i18n.admin.serviceArea.boundary.emptyStatus"
+    },
+    {
+      "nodeId": "217:1909",
+      "key": "admin.serviceArea.new.impact",
+      "english": "Both services start off until staff enables them.",
+      "nodeName": "i18n.admin.serviceArea.new.impact"
+    },
+    {
+      "nodeId": "217:1910",
+      "key": "common.cancel",
+      "english": "Cancel",
+      "nodeName": "i18n.common.cancel"
+    },
+    {
+      "nodeId": "217:1914",
+      "key": "admin.serviceArea.boundary.emptyCaption",
+      "english": "Define a town boundary to continue.",
+      "nodeName": "i18n.admin.serviceArea.boundary.emptyCaption"
+    },
+    {
+      "nodeId": "217:1954",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "I217:1639;28:4",
+      "key": "admin.serviceArea.action.addTown",
+      "english": "Add town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1768;28:4",
+      "key": "admin.serviceArea.action.addTown",
+      "english": "Add town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1726;28:4",
+      "key": "admin.serviceArea.action.saveTown",
+      "english": "Save town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1754;28:4",
+      "key": "admin.serviceArea.action.saveTown",
+      "english": "Save town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1911;28:4",
+      "key": "admin.serviceArea.action.saveTown",
+      "english": "Save town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1778;28:8",
+      "key": "admin.serviceArea.action.saving",
+      "english": "Saving…",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1780;28:4",
+      "key": "admin.serviceArea.action.retrySave",
+      "english": "Retry save",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1802;28:4",
+      "key": "admin.serviceArea.action.staffSignIn",
+      "english": "Staff sign-in",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1865;28:4",
+      "key": "passenger.pickupArea.action.changePickup",
+      "english": "Change pickup",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I217:1811;176:3093",
+      "key": "passenger.pickupTown.eyebrow",
+      "english": "CHOOSE A PICKUP",
+      "nodeName": "Eyebrow"
+    },
+    {
+      "nodeId": "I217:1811;176:3095",
+      "key": "passenger.pickupTown.title",
+      "english": "Choose pickup town",
+      "nodeName": "Title"
+    },
+    {
+      "nodeId": "I217:1811;176:3096",
+      "key": "passenger.pickupTown.description",
+      "english": "Only towns enabled for e-rickshaw pickups appear here.",
+      "nodeName": "Description"
+    },
+    {
+      "nodeId": "I217:1822;176:3093",
+      "key": "passenger.pickupArea.eyebrow",
+      "english": "PICKUP AREA",
+      "nodeName": "Eyebrow"
+    },
+    {
+      "nodeId": "I217:1822;176:3095",
+      "key": "passenger.pickupArea.title",
+      "english": "Pickup unavailable",
+      "nodeName": "Title"
+    },
+    {
+      "nodeId": "I217:1822;176:3096",
+      "key": "passenger.pickupArea.description",
+      "english": "Choose a pickup within an enabled town to continue.",
+      "nodeName": "Description"
+    },
+    {
+      "nodeId": "I217:1833;176:3093",
+      "key": "passenger.manualPickup.eyebrow",
+      "english": "MANUAL PICKUP",
+      "nodeName": "Eyebrow"
+    },
+    {
+      "nodeId": "I217:1833;176:3095",
+      "key": "passenger.manualPickup.title",
+      "english": "Choose manually",
+      "nodeName": "Title"
+    },
+    {
+      "nodeId": "I217:1833;176:3096",
+      "key": "passenger.manualPickup.description",
+      "english": "Location access is off. Search for an enabled town.",
+      "nodeName": "Description"
+    },
+    {
+      "nodeId": "I217:1846;28:11",
+      "key": "passenger.pickupTown.searchPlaceholder",
+      "english": "Search town",
+      "nodeName": "Enter value"
+    },
+    {
+      "nodeId": "I217:1873;28:11",
+      "key": "passenger.pickupTown.searchPlaceholder",
+      "english": "Search town",
+      "nodeName": "Enter value"
+    },
+    {
+      "nodeId": "I217:1497;197:1323",
+      "key": "admin.serviceArea.chromeTitle",
+      "english": "Service towns",
+      "nodeName": "Review title"
+    },
+    {
+      "nodeId": "I217:1497;197:1325",
+      "key": "admin.serviceArea.chromeSummary",
+      "english": "SERVICE AREA  /  Staff only",
+      "nodeName": "Applicant summary"
+    },
+    {
+      "nodeId": "I217:1621;217:1484",
+      "key": "admin.serviceArea.pickupEnabled",
+      "english": "●  Enabled for pickups",
+      "nodeName": "E-rickshaw status"
+    },
+    {
+      "nodeId": "I217:1627;217:1484",
+      "key": "admin.serviceArea.pickupEnabled",
+      "english": "●  Enabled for pickups",
+      "nodeName": "E-rickshaw status"
+    },
+    {
+      "nodeId": "I217:1633;217:1484",
+      "key": "admin.serviceArea.pickupOff",
+      "english": "○  Off for pickups",
+      "nodeName": "E-rickshaw status"
+    },
+    {
+      "nodeId": "I217:1621;217:1485",
+      "key": "admin.serviceArea.carpoolEnabled",
+      "english": "●  Enabled for routes",
+      "nodeName": "Carpool status"
+    },
+    {
+      "nodeId": "I217:1627;217:1485",
+      "key": "admin.serviceArea.carpoolOff",
+      "english": "○  Off for routes",
+      "nodeName": "Carpool status"
+    },
+    {
+      "nodeId": "I217:1633;217:1485",
+      "key": "admin.serviceArea.carpoolEnabled",
+      "english": "●  Enabled for routes",
+      "nodeName": "Carpool status"
+    },
+    {
+      "nodeId": "I217:1709;217:1570",
+      "key": "admin.serviceArea.pickupToggle",
+      "english": "E-rickshaw pickups",
+      "nodeName": "Service label"
+    },
+    {
+      "nodeId": "I217:1709;217:1571",
+      "key": "admin.serviceArea.pickupToggleHelp",
+      "english": "Allow pickup points inside this town",
+      "nodeName": "Service description"
+    },
+    {
+      "nodeId": "I217:1715;217:1570",
+      "key": "admin.serviceArea.carpoolToggle",
+      "english": "Carpool routes",
+      "nodeName": "Service label"
+    },
+    {
+      "nodeId": "I217:1715;217:1571",
+      "key": "admin.serviceArea.carpoolToggleHelp",
+      "english": "Allow this town as an origin or destination",
+      "nodeName": "Service description"
+    },
+    {
+      "nodeId": "I217:1848;217:1806",
+      "key": "passenger.pickupTown.available",
+      "english": "E-rickshaw pickups available",
+      "nodeName": "Eligibility"
+    },
+    {
+      "nodeId": "222:2051",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "222:2052",
+      "key": "admin.serviceArea.barpetaReady.title",
+      "english": "Barpeta service area",
+      "nodeName": "i18n.admin.serviceArea.barpetaReady.title"
+    },
+    {
+      "nodeId": "222:2053",
+      "key": "admin.serviceArea.barpetaReady.subtitle",
+      "english": "Boundary defined. Review each service before saving.",
+      "nodeName": "i18n.admin.serviceArea.barpetaReady.subtitle"
+    },
+    {
+      "nodeId": "222:2056",
+      "key": "admin.serviceArea.editor.heading",
+      "english": "TOWN DETAILS",
+      "nodeName": "i18n.admin.serviceArea.editor.heading"
+    },
+    {
+      "nodeId": "222:2057",
+      "key": "admin.serviceArea.editor.description",
+      "english": "Set availability by service. One can stay enabled while the other is off.",
+      "nodeName": "i18n.admin.serviceArea.editor.description"
+    },
+    {
+      "nodeId": "222:2062",
+      "key": "admin.serviceArea.boundary.heading",
+      "english": "Town boundary",
+      "nodeName": "i18n.admin.serviceArea.boundary.heading"
+    },
+    {
+      "nodeId": "222:2063",
+      "key": "admin.serviceArea.barpetaReady.boundaryStatus",
+      "english": "Boundary ready  •  5 points",
+      "nodeName": "i18n.admin.serviceArea.barpetaReady.boundaryStatus"
+    },
+    {
+      "nodeId": "222:2064",
+      "key": "admin.serviceArea.barpetaReady.impact",
+      "english": "E-rickshaw pickup is on; carpool routes remain off.",
+      "nodeName": "i18n.admin.serviceArea.barpetaReady.impact"
+    },
+    {
+      "nodeId": "222:2065",
+      "key": "common.cancel",
+      "english": "Cancel",
+      "nodeName": "i18n.common.cancel"
+    },
+    {
+      "nodeId": "222:2068",
+      "key": "admin.serviceArea.barpetaReady.boundaryCaption",
+      "english": "Boundary preview",
+      "nodeName": "i18n.admin.serviceArea.barpetaReady.boundaryCaption"
+    },
+    {
+      "nodeId": "222:2069",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "222:2097",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "222:2098",
+      "key": "admin.serviceArea.adding.title",
+      "english": "Adding Barpeta",
+      "nodeName": "i18n.admin.serviceArea.adding.title"
+    },
+    {
+      "nodeId": "222:2099",
+      "key": "admin.serviceArea.adding.subtitle",
+      "english": "The town stays unavailable until this save is confirmed.",
+      "nodeName": "i18n.admin.serviceArea.adding.subtitle"
+    },
+    {
+      "nodeId": "222:2103",
+      "key": "admin.serviceArea.table.town",
+      "english": "TOWN",
+      "nodeName": "i18n.admin.serviceArea.table.town"
+    },
+    {
+      "nodeId": "222:2104",
+      "key": "admin.serviceArea.table.e-rickshaw_pickups",
+      "english": "E-RICKSHAW PICKUPS",
+      "nodeName": "i18n.admin.serviceArea.table.e-rickshaw_pickups"
+    },
+    {
+      "nodeId": "222:2105",
+      "key": "admin.serviceArea.table.carpool_routes",
+      "english": "CARPOOL ROUTES",
+      "nodeName": "i18n.admin.serviceArea.table.carpool_routes"
+    },
+    {
+      "nodeId": "222:2106",
+      "key": "admin.serviceArea.table.updated",
+      "english": "UPDATED",
+      "nodeName": "i18n.admin.serviceArea.table.updated"
+    },
+    {
+      "nodeId": "222:2112",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "222:2144",
+      "key": "admin.serviceArea.eyebrow",
+      "english": "SERVICE AREA CONTROL",
+      "nodeName": "i18n.admin.serviceArea.eyebrow"
+    },
+    {
+      "nodeId": "222:2145",
+      "key": "admin.serviceArea.barpetaAdded.title",
+      "english": "4 service towns",
+      "nodeName": "i18n.admin.serviceArea.barpetaAdded.title"
+    },
+    {
+      "nodeId": "222:2146",
+      "key": "admin.serviceArea.configured.subtitle",
+      "english": "E-rickshaw pickup and carpool routes are configured separately.",
+      "nodeName": "i18n.admin.serviceArea.configured.subtitle"
+    },
+    {
+      "nodeId": "222:2150",
+      "key": "admin.serviceArea.table.town",
+      "english": "TOWN",
+      "nodeName": "i18n.admin.serviceArea.table.town"
+    },
+    {
+      "nodeId": "222:2151",
+      "key": "admin.serviceArea.table.e-rickshaw_pickups",
+      "english": "E-RICKSHAW PICKUPS",
+      "nodeName": "i18n.admin.serviceArea.table.e-rickshaw_pickups"
+    },
+    {
+      "nodeId": "222:2152",
+      "key": "admin.serviceArea.table.carpool_routes",
+      "english": "CARPOOL ROUTES",
+      "nodeName": "i18n.admin.serviceArea.table.carpool_routes"
+    },
+    {
+      "nodeId": "222:2153",
+      "key": "admin.serviceArea.table.updated",
+      "english": "UPDATED",
+      "nodeName": "i18n.admin.serviceArea.table.updated"
+    },
+    {
+      "nodeId": "222:2158",
+      "key": "admin.serviceArea.exampleNote",
+      "english": "Service changes take effect after a confirmed save.",
+      "nodeName": "i18n.admin.serviceArea.exampleNote"
+    },
+    {
+      "nodeId": "222:2159",
+      "key": "admin.serviceArea.backOverview",
+      "english": "← Back to overview",
+      "nodeName": "i18n.admin.serviceArea.backOverview"
+    },
+    {
+      "nodeId": "I222:2191;28:6",
+      "key": "admin.serviceArea.action.defineBoundary",
+      "english": "Define boundary",
+      "nodeName": "Cancel"
+    },
+    {
+      "nodeId": "I222:2066;28:4",
+      "key": "admin.serviceArea.action.saveTown",
+      "english": "Save town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I222:2111;28:8",
+      "key": "admin.serviceArea.action.saving",
+      "english": "Saving…",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I222:2157;28:4",
+      "key": "admin.serviceArea.action.addTown",
+      "english": "Add town",
+      "nodeName": "Continue"
+    },
+    {
+      "nodeId": "I222:2110;197:1012",
+      "key": "admin.serviceArea.adding.noticeTitle",
+      "english": "Adding town",
+      "nodeName": "Status title"
+    },
+    {
+      "nodeId": "I222:2110;197:1013",
+      "key": "admin.serviceArea.adding.noticeDetail",
+      "english": "Waiting for confirmation.",
+      "nodeName": "Status detail"
+    },
+    {
+      "nodeId": "I222:2049;197:1323",
+      "key": "admin.serviceArea.chromeTitle",
+      "english": "Service towns",
+      "nodeName": "Review title"
+    },
+    {
+      "nodeId": "I222:2049;197:1325",
+      "key": "admin.serviceArea.chromeSummary",
+      "english": "SERVICE AREA  /  Staff only",
+      "nodeName": "Applicant summary"
+    },
+    {
+      "nodeId": "I222:2095;197:1323",
+      "key": "admin.serviceArea.chromeTitle",
+      "english": "Service towns",
+      "nodeName": "Review title"
+    },
+    {
+      "nodeId": "I222:2095;197:1325",
+      "key": "admin.serviceArea.chromeSummary",
+      "english": "SERVICE AREA  /  Staff only",
+      "nodeName": "Applicant summary"
+    },
+    {
+      "nodeId": "I222:2142;197:1323",
+      "key": "admin.serviceArea.chromeTitle",
+      "english": "Service towns",
+      "nodeName": "Review title"
+    },
+    {
+      "nodeId": "I222:2142;197:1325",
+      "key": "admin.serviceArea.chromeSummary",
+      "english": "SERVICE AREA  /  Staff only",
+      "nodeName": "Applicant summary"
+    }
+  ]
+}

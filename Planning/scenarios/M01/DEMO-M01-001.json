@@ -1,0 +1,27 @@
+{
+  "scenarioId": "DEMO-M01-001",
+  "schemaContractVersion": "Phase4-2026-11-13",
+  "scenarioVersion": 1,
+  "featureModuleId": "M01",
+  "screenIds": ["S01", "S09"],
+  "entityIds": ["E01", "E02"],
+  "userRole": "passenger",
+  "businessRuleState": {
+    "decisionIds": ["D02", "D03", "D43"],
+    "description": "A signed-in passenger retains the same account and role after choosing Assamese."
+  },
+  "syntheticRecords": {
+    "E01": [{"schemaVersion": 1, "uid": "demo-passenger-001", "authProvider": "phone", "accessStatus": "active", "preferredLanguage": "as", "createdAt": "2026-11-13T08:00:00Z", "updatedAt": "2026-11-13T08:02:00Z"}],
+    "E02": [{"schemaVersion": 1, "uid": "demo-passenger-001", "displayName": "Asha Das", "createdAt": "2026-11-13T08:01:00Z", "updatedAt": "2026-11-13T08:01:00Z"}]
+  },
+  "expectedUiState": {
+    "S01": "Returning signed-in passenger",
+    "S09": "Assamese selected; return to the same passenger context"
+  },
+  "figmaRefs": [
+    {"screenId": "S01", "nodeId": "32:2", "variant": "demo entry, not a completed S01 frame", "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=32-2"},
+    {"screenId": "S09", "nodeId": "32:18", "variant": "demo state, not a completed S09 frame", "url": "https://www.figma.com/design/9p6Spi1u86fe978dd1f0Lm/SafarSaathi?node-id=32-18"}
+  ],
+  "assumptions": ["Names and timestamps are synthetic; the frames validate component composition only."],
+  "sourceRefs": ["D02", "D03", "D43", "E01", "E02", "M01"]
+}
